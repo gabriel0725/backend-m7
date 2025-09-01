@@ -1,3 +1,5 @@
+package Tarefa_M7;
+
 /**
  * @author Gabri
  */
@@ -43,12 +45,12 @@ public class Livro {
 
     // método para emprestar o livro
     public void emprestar(){
-        System.out.println("Livro emprestado");
+        System.out.println("Tarefa_M7.Livro emprestado");
     }
 
     // método para devolver o livro
     public void devolver(){
-        System.out.println("Livro devolvido");
+        System.out.println("Tarefa_M7.Livro devolvido");
     }
 
     // método para exibir as informações do livro
